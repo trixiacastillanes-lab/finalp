@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fdf6ff; 
+    color: #555;
+    
+nav {
+    background: pink; 
+    padding: 14px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 18px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #7a4ba0; 
+}
+
+section {
+    padding: 40px;
+    
+}
+
+.hero {
+    background: #ffeaf3; 
+    padding: 80px;
+    text-align: center;
+    border-bottom: 2px solid #f7d5e6;
+}
+
+.hero h1 span {
+    color: #9c6ae3; 
+}
+
+h2 {
+    color: #7a4ba0;
+}
+
+.work-item {
+    background: lightpurple;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #e8daff;
+}
+
+.act-img {
+    width: 100%;
+    max-width: 400px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #c7e9ff;
+    color: #444;
+    margin-top: 40px;
+}
+
+.goals li {
+    margin-bottom: 8px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.about-img, .contact-img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    object-fit: cover;
+}
+
+.activity-box {
+    background: pink;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.activity-box p {
+    flex: 1;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.act-img {
+    width: 180px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.header {
+    background: linear-gradient(to right, #f7c6df, #f9d7f2, #fbeafe);
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: #ff5fa2;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    margin-top: 10px;
+    color: #d85b92;
+    font-style: italic;
+}
